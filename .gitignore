@@ -1,0 +1,39 @@
+# --- Временные файлы компиляции Visual Studio ---
+*.obj
+*.ilk
+*.pdb
+*.tlog
+*.lastbuildstate
+*.idb
+*.lnk
+
+# --- Папки сборки (Выходные файлы) ---
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+ARM/
+ARM64/
+
+# --- Настройки пользователя и кэш IDE ---
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# --- Базы данных кода (IntelliSense) ---
+*.ncb
+*.sdf
+*.opensdf
+*.VC.db
+*.VC.opendb
+
+# --- Файлы сборки CMake (если применимо) ---
+CMakeSettings.json
+CMakeUserPresets.json
+/out/
+
+# --- Логи и временные файлы системы ---
+*.log
+*.tmp
